@@ -1,0 +1,15 @@
+{
+  "priority_inheritance_verified": true,
+  "high_priority_completion_tick": 4,
+  "medium_first_run_tick": 5,
+  "fair_share_run_counts": {
+    "A": 18,
+    "B": 18
+  },
+  "preemptions": 1,
+  "checkpoints": 1,
+  "saved_progress_preserved": true,
+  "victim_finished_under_adversarial_load": true,
+  "victim_finish_tick": 12,
+  "tests_passed": 11
+}
